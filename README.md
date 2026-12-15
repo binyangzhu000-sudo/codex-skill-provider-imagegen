@@ -92,7 +92,7 @@ python scripts/generate_image.py \
 Atlas Cloud mode submits `openai/gpt-image-2/text-to-image` to the asynchronous
 Image Generation API, polls the returned prediction with bounded backoff, and
 downloads the first completed output. Override the model with `--model` after
-checking its current input schema in the [Atlas Cloud model catalog](https://www.atlascloud.ai/models).
+checking its current input schema in the [Atlas Cloud model catalog](https://www.atlascloud.ai/models?utm_source=github&utm_medium=link&utm_campaign=codex-skill-provider-imagegen).
 The script reads only `ATLASCLOUD_API_KEY`; the key is never printed.
 
 ## Files
